@@ -1,0 +1,2 @@
+dataset_scope,samples_used,PINN_training_seconds,PINN_inference_seconds,PINN_total_seconds
+all_rows_single_fit,1501,82.09301781654358,0.006239175796508789,83.76491236686707

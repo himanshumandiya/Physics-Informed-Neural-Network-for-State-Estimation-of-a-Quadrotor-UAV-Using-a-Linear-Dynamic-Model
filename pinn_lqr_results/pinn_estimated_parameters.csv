@@ -1,0 +1,2 @@
+dataset_scope,samples_used,mass_kg,Jx_kgm2,Jy_kgm2,Jz_kgm2,PINN_training_seconds,PINN_inference_seconds,PINN_total_seconds
+all_rows_single_fit,1501,1.2555145025253296,0.048550836741924286,0.027097631245851517,0.05826789513230324,82.09301781654358,0.006239175796508789,83.76491236686707

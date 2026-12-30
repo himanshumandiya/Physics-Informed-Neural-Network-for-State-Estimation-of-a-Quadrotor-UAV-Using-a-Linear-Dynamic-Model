@@ -1,0 +1,2 @@
+settling_time_s,control_energy_norm,thrust_effort_N2_s,torque_effort_Nm2_s,peak_thrust_deviation_N,position_ISE_m2_s,final_position_error_m,final_attitude_error_rad,saturation_samples,rho,max_closed_loop_pole
+2.69,0.3111094087689554,1.4346716828640587,0.0003792536100157054,2.8061632184556116,4.1035022826724346,2.6583929312460446e-05,0.00016053597739184878,0,10.0,0.992179195390343
